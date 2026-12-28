@@ -1,23 +1,36 @@
-## Surendra Shiwakoti
+# Hello, I'm Geomatics Engineer and Geospatial Scientist, Surendra Shiwakoti 👋
 [![GitHub Badge](https://img.shields.io/github/followers/pratik-tan10?style=social)](https://github.com/shiwakotisurendra?tab=followers)
 [![YouTube Badge](https://img.shields.io/badge/My-YouTube-red)](https://www.youtube.com/@geosuren)
 [![Website Badge](https://img.shields.io/badge/Personal-Website-green)](https://shiwakotisurendra.github.io/)
 [![LinkedIn Badge](https://img.shields.io/badge/My-LinkedIn-blue)](https://www.linkedin.com/in/geosuren)
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=shiwakotisurendra.github.io)
 
-- 🔭 I am a Geomatics Engineer and MSc. Geoinformatics graduate from University of Muenster, Germany. I’m currently working as a Full-time Research Associate in Climate Adaptation Project for Cologne University of Applied Sciences, Germany with the concept of Co-creation in the region. I contribute to web-based geodata management/web-GIS development as well spatial analysis using open source programming tools and GIS platforms. 
 
-<!--
-**shiwakotisurendra/shiwakotisurendra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work satellite data into ground change indicators, geodata platforms and web tools for climate change analysis, visualization and create digital solutions. Currently, I'm a Research Associate in geospatial science at **TH Köln** (Cologne, Germany), with an MSc in Geoinformatics from the University of Münster.
 
-Here are some ideas to get you started:
+[Portfolio](https://shiwakotisurendra.github.io/) · [LinkedIn](https://www.linkedin.com/in/geosuren) · [YouTube](https://www.youtube.com/@geosuren) · [ORCID](https://orcid.org/0009-0000-4212-8182) · [Email](mailto:shiwakotisurendra@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+[![Land surface temperature in Chitwan, Nepal, March to May 2025](https://raw.githubusercontent.com/shiwakotisurendra/geosuren/master/data/chitwan/lst_2025.png)](https://shiwakotisurendra.github.io/geosuren/map.html)
+
+*Surface temperature in Chitwan, Nepal, 2025. [Open the interactive map](https://shiwakotisurendra.github.io/geosuren/map.html).*
+
+### Selected projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Chitwan heat map](https://github.com/shiwakotisurendra/geosuren) | Yearly heat and vegetation maps, rebuilt automatically from open Landsat data | Python, STAC, GitHub Actions, Leaflet |
+| [Leverkusen UHI Viewer](https://github.com/shiwakotisurendra/leverkusen-uhi-viewer) | Summer heat island maps for 2015–2025 | Google Earth Engine |
+| [Urban heat in Bharatpur](https://github.com/shiwakotisurendra/Master-thesis-Surendra) | MSc thesis on urban growth and heat islands, 2013–2021 | Python, QGIS, Landsat 8 |
+
+### Tools I use
+
+**Earth observation:** Google Earth Engine, QGIS, ArcGIS Pro, GDAL, STAC  
+**Code:** Python, R, JavaScript, SQL  
+**Geodata platforms:** PostGIS, GeoServer, GeoNode  
+**Machine learning:** scikit-learn, TensorFlow, PyTorch
+
+### Latest publication
+
+Shiwakoti, S. & Ramirez Duval, J. L. (2026). *A Google Earth Engine–Based Framework for Dynamic Urban Heat Island Analysis Using Landsat 8/9 (2015–2025)*. [Zenodo](https://doi.org/10.5281/zenodo.19921427)
+ ⚡ Fun fact: ...
 -->
