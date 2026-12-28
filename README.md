@@ -5,8 +5,7 @@
 [![LinkedIn Badge](https://img.shields.io/badge/My-LinkedIn-blue)](https://www.linkedin.com/in/geosuren)
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=shiwakotisurendra.github.io)
 
-
-I work satellite data into ground change indicators, geodata platforms and web tools for climate change analysis, visualization and create digital solutions. Currently, I'm a Research Associate in geospatial science at **TH Köln** (Cologne, Germany), with an MSc in Geoinformatics from the University of Münster.
+I work on geospatial and earth observation data and turn them into measurement indicators, create geodata platforms, and develop web-based tools for climate change analysis, visualization and create digital solutions. Currently, I'm a Research Associate in geospatial science at **TH Köln** (Cologne, Germany), with an MSc in Geoinformatics from the University of Münster.
 
 [Portfolio](https://shiwakotisurendra.github.io/) · [LinkedIn](https://www.linkedin.com/in/geosuren) · [YouTube](https://www.youtube.com/@geosuren) · [ORCID](https://orcid.org/0009-0000-4212-8182) · [Email](mailto:shiwakotisurendra@gmail.com)
 
