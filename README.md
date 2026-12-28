@@ -1,4 +1,4 @@
-# Hello, I'm Geomatics Engineer and Geospatial Scientist, Surendra Shiwakoti 👋
+# Hello, I'm Geomatics Engineer and Geospatial Scientist, Surendra Shiwakoti !!!
 [![GitHub Badge](https://img.shields.io/github/followers/pratik-tan10?style=social)](https://github.com/shiwakotisurendra?tab=followers)
 [![YouTube Badge](https://img.shields.io/badge/My-YouTube-red)](https://www.youtube.com/@geosuren)
 [![Website Badge](https://img.shields.io/badge/Personal-Website-green)](https://shiwakotisurendra.github.io/)
@@ -32,5 +32,3 @@ I work satellite data into ground change indicators, geodata platforms and web t
 ### Latest publication
 
 Shiwakoti, S. & Ramirez Duval, J. L. (2026). *A Google Earth Engine–Based Framework for Dynamic Urban Heat Island Analysis Using Landsat 8/9 (2015–2025)*. [Zenodo](https://doi.org/10.5281/zenodo.19921427)
- ⚡ Fun fact: ...
--->
